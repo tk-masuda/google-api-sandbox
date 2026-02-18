@@ -37,6 +37,8 @@ google-api-sandbox/
 
 ## 使い方
 
+> **Windows環境の場合:** `python3` / `pip3` は `python` / `pip` に読み替えてください。
+
 ### Python動作確認
 
 ```bash
